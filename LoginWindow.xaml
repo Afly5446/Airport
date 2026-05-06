@@ -1,0 +1,29 @@
+<Window x:Class="AirportFlightsBaggageSystemWpf.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Login" Height="260" Width="420"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Автоматизированная система учёта рейсов и багажа аэропорта"
+                   FontSize="14" FontWeight="SemiBold" Margin="0,0,0,16" TextWrapping="Wrap"/>
+
+        <Label Grid.Row="1" Content="Логин"/>
+        <TextBox x:Name="UsernameBox" Grid.Row="1" Margin="70,0,0,0" Height="26" VerticalAlignment="Center"/>
+
+        <Label Grid.Row="2" Content="Пароль" Margin="0,10,0,0"/>
+        <PasswordBox x:Name="PasswordBox" Grid.Row="2" Margin="70,10,0,0" Height="26" VerticalAlignment="Center"/>
+
+        <Button Grid.Row="3" Content="Войти" Height="34" Width="120"
+                Margin="0,18,0,0" HorizontalAlignment="Left" Click="Login_Click"/>
+
+        <TextBlock Grid.Row="4" x:Name="ErrorText" Foreground="Crimson" Margin="0,12,0,0" TextWrapping="Wrap"/>
+    </Grid>
+</Window>
+
